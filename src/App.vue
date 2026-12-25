@@ -36,7 +36,7 @@ const currentView = computed(() => {
       <!--Skapar header och footer i denna fil, eftersom att den ska vara samma oavsett vilken sida-->
       <nav class="navbar navbar-expand-lg navbar-dark px-3 px-lg-5 py-2">
         <a class="navbar-brand" href="#/">
-          <h1 class="m-0">Pizzeria Sera</h1>
+          <h1 class="sera-font m-0">Pizzeria Sera</h1>
         </a>
         <button
           class="navbar-toggler"
@@ -83,8 +83,8 @@ const currentView = computed(() => {
         <section
           class="order-3 order-lg-1 col-12 col-lg-4 d-flex justify-content-center align-items-center flex-column position-relative"
         >
-          <h2 class="h1">Pizzeria Sera</h2>
-          <p>Pizza - Kebab - Sallad - Hamburgare - Lasagne</p>
+          <h2 class="h1 sera-font">Pizzeria Sera</h2>
+          <p class="sera-font">Pizza - Kebab - Sallad - Hamburgare - Lasagne</p>
           <img
             class="position-absolute spinning-logo"
             src="./assets/cola.gif"
@@ -134,6 +134,10 @@ body {
 
 header {
   background-color: #00027c;
+}
+
+.sera-font {
+  font-family: 'Noto';
 }
 
 footer section {

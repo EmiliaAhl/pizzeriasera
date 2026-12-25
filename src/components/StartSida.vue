@@ -5,7 +5,7 @@ import DividerItem from './DividerItem.vue'
 <template>
   <section class="hero p-5 d-flex flex-column align-items-center justify-content-center">
     <div>
-      <h2 class="h1 m-5 text-center">Pizzeria Sera</h2>
+      <h2 class="h1 m-4 text-center sera-font">Pizzeria Sera</h2>
       <h3 class="text-center fw-bold h4">Njut av autentiska smaker på Pizzeria Sera i Göteborg!</h3>
       <p class="text-center">
         Utforska vår varierade meny för en smakrik upplevelse. Välkommen till vår pizzeria i hjärtat
@@ -64,6 +64,10 @@ export default {
 <style>
 section {
   background-color: #3f1412;
+}
+
+.sera-font {
+  font-family: 'Noto';
 }
 
 .hero {
