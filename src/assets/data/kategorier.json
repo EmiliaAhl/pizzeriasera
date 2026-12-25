@@ -1,0 +1,58 @@
+ [
+  {
+    "id": "prisklass1",
+    "namn": "Prisklass 1",
+    "standard": 115,
+    "familj": 240,
+    "barn": 75
+  },
+  {
+    "id": "prisklass2",
+    "namn": "Prisklass 2",
+    "standard": 120,
+    "familj": 250,
+    "barn": 80
+  },
+  {
+    "id": "prisklass3",
+    "namn": "Prisklass 3",
+    "standard": 125,
+    "familj": 260,
+    "barn": 80
+  },
+  {
+    "id": "prisklass4",
+    "namn": "Prisklass 4",
+    "standard": 135,
+    "familj": 290,
+    "barn": 90
+  },
+  {
+    "id": "prisklass5",
+    "namn": "Prisklass 5",
+    "standard": 140,
+    "familj": 300,
+    "barn": 90
+  },
+  {
+    "id": "prisklass6",
+    "namn": "Prisklass 6",
+    "standard": 145,
+    "familj": 310,
+    "barn": 90
+  },
+  {
+    "id": "kebabratter",
+    "namn": "Kebabrätter",
+    "subnamn": "Välj mellan Fläskarré eller Nötkött"
+  },
+  {
+    "id": "sallader",
+    "namn": "Sallader",
+    "subnamn": "Hembakat bröd ingår"
+  },
+  {
+    "id": "lasagne",
+    "namn": "Lasagne"
+  }
+]

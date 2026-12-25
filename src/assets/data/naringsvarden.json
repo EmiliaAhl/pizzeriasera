@@ -1,0 +1,222 @@
+
+{
+  "storlekar": {
+    "barn": 0.65,
+    "standard": 1.0,
+    "familj": 1.8
+  },
+  "ingredienser": {
+    "pizzadeg": {
+      "gram": 250,
+      "livsmedelsnummer": 2073
+    },
+    "tomatsås": {
+      "gram": 70,
+      "livsmedelsnummer": 2032
+    },
+    "ost": {
+      "gram": 100,
+      "livsmedelsnummer": 69
+    },
+    "mozzarella": {
+      "gram": 80,
+      "livsmedelsnummer": 1708
+    },
+    "gorgonzola": {
+      "gram": 40,
+      "livsmedelsnummer": 59
+    },
+    "vitost": {
+      "gram": 40,
+      "livsmedelsnummer": 1571
+    },
+    "skinka": {
+      "gram": 50,
+      "livsmedelsnummer": 783
+    },
+    "lufttorkad skinka": {
+      "gram": 40,
+      "livsmedelsnummer": 782
+    },
+    "salami": {
+      "gram": 40,
+      "livsmedelsnummer": 1183
+    },
+    "bacon": {
+      "gram": 40,
+      "livsmedelsnummer": 779
+    },
+    "köttfärs": {
+      "gram": 60,
+      "livsmedelsnummer": 1649
+    },
+    "oxfilé": {
+      "gram": 70,
+      "livsmedelsnummer": 1832
+    },
+    "kebabkött": {
+      "gram": 80,
+      "livsmedelsnummer": 1618
+    },
+    "kycklingkebab": {
+      "gram": 80,
+      "livsmedelsnummer": 903
+    },
+    "kyckling": {
+      "gram": 80,
+      "livsmedelsnummer": 903
+    },
+    "tonfisk": {
+      "gram": 50,
+      "livsmedelsnummer": 991
+    },
+    "räkor": {
+      "gram": 50,
+      "livsmedelsnummer": 1095
+    },
+    "musslor": {
+      "gram": 40,
+      "livsmedelsnummer": 1089
+    },
+    "crabfish": {
+      "gram": 40,
+      "livsmedelsnummer": 1603
+    },
+    "kräftstjärtar": {
+      "gram": 40,
+      "livsmedelsnummer": 2128
+    },
+    "champinjoner": {
+      "gram": 40,
+      "livsmedelsnummer": 1669
+    },
+    "paprika": {
+      "gram": 30,
+      "livsmedelsnummer": 262
+    },
+    "lök": {
+      "gram": 25,
+      "livsmedelsnummer": 2216
+    },
+    "vitlök": {
+      "gram": 5,
+      "livsmedelsnummer": 280
+    },
+    "tomat": {
+      "gram": 40,
+      "livsmedelsnummer": 1979
+    },
+    "isbergssallad": {
+      "gram": 30,
+      "livsmedelsnummer": 253
+    },
+    "gurka": {
+      "gram": 30,
+      "livsmedelsnummer": 252
+    },
+    "ruccola": {
+      "gram": 10,
+      "livsmedelsnummer": 1759
+    },
+    "ananas": {
+      "gram": 40,
+      "livsmedelsnummer": 493
+    },
+    "banan": {
+      "gram": 40,
+      "livsmedelsnummer": 435
+    },
+    "oliver": {
+      "gram": 20,
+      "livsmedelsnummer": 304
+    },
+    "majs": {
+      "gram": 30,
+      "livsmedelsnummer": 302
+    },
+    "sparris": {
+      "gram": 30,
+      "livsmedelsnummer": 306
+    },
+    "kronärtskocka": {
+      "gram": 30,
+      "livsmedelsnummer": 254
+    },
+    "jalapeno": {
+      "gram": 15,
+      "livsmedelsnummer": 262
+    },
+    "peperoni": {
+      "gram": 20,
+      "livsmedelsnummer": 287
+    },
+    "ägg": {
+      "gram": 50,
+      "livsmedelsnummer": 955
+    },
+    "jordnötter": {
+      "gram": 20,
+      "livsmedelsnummer": 1222
+    },
+    "falafel": {
+      "gram": 100,
+      "livsmedelsnummer": 1626
+    },
+    "pommes": {
+      "gram": 120,
+      "livsmedelsnummer": 174
+    },
+    "ris": {
+      "gram": 150,
+      "livsmedelsnummer": 1748
+    },
+    "pesto": {
+      "gram": 20,
+      "livsmedelsnummer": 1585
+    },
+    "bearnaisesås": {
+      "gram": 40,
+      "livsmedelsnummer": 1695
+    },
+    "kebabsås": {
+      "gram": 40,
+      "livsmedelsnummer": 1700
+    },
+    "curry": {
+      "gram": 5,
+      "livsmedelsnummer": 2072
+    },
+    "stark krydda": {
+      "gram": 3,
+      "livsmedelsnummer": 2072
+    },
+    "mango chutney": {
+      "gram": 25,
+      "livsmedelsnummer": 2244
+    },
+    "pastaplattor": {
+      "gram": 100,
+      "livsmedelsnummer": 1689
+    },
+    "ostsås": {
+      "gram": 100,
+      "livsmedelsnummer": 1697
+    },
+    "hamburgarbröd": {
+      "gram": 100,
+      "livsmedelsnummer": 1882
+    },
+    "hamburgare": {
+      "gram": 150,
+      "livsmedelsnummer": 1855
+    },
+    "hamburgerdressing": {
+      "gram": 100,
+      "livsmedelsnummer": 1805
+    },
+    "ketchup": {
+      "gram": 50,
+      "livsmedelsnummer": 1551
+    }
+  }
+}

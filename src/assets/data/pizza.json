@@ -1,0 +1,633 @@
+
+{
+  "prisklass1": [
+    {
+      "id": 1,
+      "namn": "Margerita",
+      "info":"endast ost och tomatsås" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås"]
+    },
+    {
+      "id": 2,
+      "namn": "Vesuvio",
+      "info":"skinka" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås", "skinka"]
+    },
+    {
+      "id": 3,
+      "namn": "Funghi",
+      "info":"champinjoner" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","champinjoner"]
+    },
+    {
+      "id": 4,
+      "namn": "Pescatore",
+      "info":"tonfisk" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","tonfisk"]
+    },
+    {
+      "id": 5,
+      "namn": "Diablo",
+      "info":"köttfärs med stark krydda" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås", "köttfärs"]
+    }
+  ],
+  "prisklass2": [
+    {
+      "id": 6,
+      "namn": "Venezia",
+      "info":"tonfisk," ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","skinka", "tonfisk"]
+    },
+    {
+      "id": 7,
+      "namn": "Capricciosa",
+      "info":"skinka, champinjoner" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","skinka", "champinjoner"]
+    },
+    {
+      "id": 8,
+      "namn": "Hawaii",
+      "info":"Skinka, Ananas" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","skinka", "ananas"]
+    },
+    {
+      "id": 9,
+      "namn": "Calzone",
+      "info":"Inbakad: skinka" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","skinka"]
+    },
+    {
+      "id": 10,
+      "namn": "Vampira",
+      "info":"Köttfärs, Champinjoner" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","köttfärs", "champinjoner"]
+    },
+    {
+      "id": 11,
+      "namn": "Laguna",
+      "info":"Salami" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","salami"]
+    },
+    {
+      "id": 12,
+      "namn": "Sorrento",
+      "info":"Skinka, Räkor" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","skinka", "räkor"]
+    },
+    {
+      "id": 13,
+      "namn": "Marinara",
+      "info":"Räkor, Musslor" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","räkor", "musslor"]
+    },
+    {
+      "id": 14,
+      "namn": "Frösön",
+      "info":"Köttfärs, Gorgonzola" ,
+      "ingredienser": ["pizzadeg", "tomatsås","köttfärs", "gorgonzola"]
+    }
+  ],
+  "prisklass3": [
+    {
+      "id": 15,
+      "namn": "El Greko",
+      "info":"Champinjoner, Paprika, Lök, Peperoni, Vitost, Oliver, Ruccola" ,
+      "ingredienser": ["pizzadeg", "tomatsås","champinjoner", "paprika", "lök", "peperoni", "vitost", "oliver", "ruccola"]
+    },
+    {
+      "id": 16,
+      "namn": "Mafiosa",
+      "info":"Skinka, Salami, Lök" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","skinka", "salami", "lök"]
+    },
+    {
+      "id": 17,
+      "namn": "Mexicana",
+      "info":" Köttfärs med stark krydda, Lök, Paprika, Jalapeno," ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","köttfärs", "lök", "paprika", "jalapeno"]
+    },
+    {
+      "id": 18,
+      "namn": "Barbone",
+      "info":"Köttfärs, Skinka, Ananas" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","köttfärs", "skinka", "ananas"]
+    },
+    {
+      "id": 19,
+      "namn": "Imperiale",
+      "info":"Köttfärs, Skinka, Lök" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","köttfärs", "skinka", "lök"]
+    },
+    {
+      "id": 20,
+      "namn": "Rimini",
+      "info":"Skinka, räkor, crabfish" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","skinka", "räkor", "crabfish"]
+    },
+    {
+      "id": 21,
+      "namn": "Caruso",
+      "info":"Köttfärs med stark krydda, Skinka, Champinjoner, " ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","köttfärs", "skinka", "champinjoner"]
+    },
+    {
+      "id": 22,
+      "namn": "Västkust",
+      "info":"Räkor, Musslor, Crabfish" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","räkor", "musslor", "crabfish"]
+    },
+    {
+      "id": 23,
+      "namn": "Lundby",
+      "info":"Skinka, Champinjoner, Salami, Paprika" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","skinka", "champinjoner", "salami", "paprika"]
+    },
+    {
+      "id": 24,
+      "namn": "Italia",
+      "info":"Skinka, Ananas, Banan, Curry" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","skinka", "ananas", "banan", "curry"]
+    },
+    {
+      "id": 25,
+      "namn": "Calzone Bussola",
+      "info":"Inbakad: Skinka, Räkor" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","skinka", "räkor"]
+    },
+    {
+      "id": 26,
+      "namn": "Calzone Capri",
+      "info":"Inbakad: Skinka, Champinjoner   " ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","skinka", "champinjoner"]
+    },
+    {
+      "id": 27,
+      "namn": "Pizza Sofia",
+      "info":"Inbakad: Skinka, Räkor ,Gorgonzola" ,
+      "ingredienser": ["pizzadeg", "tomatsås","skinka", "räkor", "gorgonzola"]
+    },
+    {
+      "id": 28,
+      "namn": "Canibale",
+      "info":"Köttfärs med stark krydda, Bacon, Lök" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","köttfärs", "bacon", "lök"]
+    },
+    {
+      "id": 29,
+      "namn": "Prinsessa",
+      "info":"Köttfärs med stark krydda, Salami, Lök" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","köttfärs", "salami", "lök"]
+    },
+    {
+      "id": 30,
+      "namn": "Bella",
+      "info":"Skinka, Bacon, Lök, Vitlök" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","skinka", "bacon", "lök", "vitlök"]
+    },
+    {
+      "id": 31,
+      "namn": "Verdi",
+      "info":"Köttfärssås, Champinjoner, Lök, Vitlök" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","köttfärs", "champinjoner", "lök", "vitlök"]
+    },
+    {
+      "id": 32,
+      "namn": "Jamaica",
+      "info":"Skinka, Champinjoner,  Räkor" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","skinka", "champinjoner", "räkor"]
+    },
+    {
+      "id": 33,
+      "namn": "Napoli",
+      "info":"Skinka, Räkor, Ananas" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","skinka", "räkor", "ananas"]
+    },
+    {
+      "id": 34,
+      "namn": "Vegeteriana",
+      "info":"Champinjoner, Lök, Paprika, Oliver, Sparris, Kronärtskocka" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","champinjoner", "lök", "paprika", "oliver", "sparris", "kronärtskocka"]
+    },
+    {
+      "id": 35,
+      "namn": "Quattro Stagione",
+      "info":"Skinka, Champinjoner, Räkor, Musslor, Kronärtskocka" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","skinka", "champinjoner", "räkor", "musslor", "kronärtskocka"]
+    }
+  ],
+  "prisklass4": [
+    {
+      "id": 36,
+      "namn": "Ciao Ciao",
+      "info":"Inbakad: Oxfile,  Champinjoner,  Lök, Vitlök" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","oxfilé", "champinjoner", "lök", "vitlök"]
+    },
+    {
+      "id": 37,
+      "namn": "Inbakad Special",
+      "info":"Inbakad: Oxfile, Gorgonzola, Bearnaisesås" ,
+      "ingredienser": ["pizzadeg", "tomatsås","oxfilé", "gorgonzola", "bearnaisesås"]
+    },
+    {
+      "id": 38,
+      "namn": "Husets",
+      "info":"Oxfile, Ägg, Bearnaisesås" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","oxfilé", "ägg", "bearnaisesås"]
+    },
+    {
+      "id": 39,
+      "namn": "Agri",
+      "info":"Kebabkött, Champinjoner, Lök, Paprika, Peperoni, Kebabsås" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","kebabkött", "champinjoner", "lök", "paprika", "peperoni", "kebabsås"]
+    },
+    {
+      "id": 40,
+      "namn": "Sera Pizza",
+      "info":"Oxfile, Paprika, Färsk Tomat, Gorgonzola" ,
+      "ingredienser": ["pizzadeg", "tomatsås","oxfilé", "paprika", "tomat", "gorgonzola"]
+    },
+    {
+      "id": 41,
+      "namn": "Africana",
+      "info":"Oxfile, Ananas, Banan, Jordnötter, Curry" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","oxfilé", "ananas", "banan", "jordnötter", "curry"]
+    },
+    {
+      "id": 42,
+      "namn": "Regina",
+      "info":"Köttfärs, Skinka, Champinjoner, Bacon,  Lök" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","köttfärs", "skinka", "champinjoner", "bacon", "lök"]
+    },
+    {
+      "id": 43,
+      "namn": "Indiana",
+      "info":"Köttfärs, Skinka, Lök, Peperoni, Vitlök, Bacon" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","köttfärs", "skinka", "lök", "peperoni", "vitlök", "bacon"]
+    },
+    {
+      "id": 44,
+      "namn": "Venedig",
+      "info":"Köttfärssås, Färsk Tomat, Champinjoner, Vitlök, Peperoni, Paprika" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","köttfärs", "tomat", "champinjoner", "vitlök", "peperoni", "paprika"]
+    },
+    {
+      "id": 45,
+      "namn": "King",
+      "info":"Kebabkött, Champinjoner, Lök, Peperoni, Kebabsås" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","kebabkött", "champinjoner", "lök", "peperoni", "kebabsås"]
+    },
+    {
+      "id": 46,
+      "namn": "Sultan",
+      "info":"Kycklingkebab, Peperoni, Kebabsås" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","kycklingkebab", "peperoni", "kebabsås"]
+    },
+    {
+      "id": 47,
+      "namn": "Kebab Pizza",
+      "info":"Kebabkött, Peperoni, Kebabsås" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","kebabkött", "peperoni", "kebabsås"]
+    },
+    {
+      "id": 48,
+      "namn": "Konya",
+      "info":"Kebabkött, Skinka, Champinjoner, Lök, Peperoni, Kebabsås, Bearniasesås" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","kebabkött", "skinka", "champinjoner", "lök", "peperoni", "kebabsås", "bearnaisesås"]
+    }
+  ],
+  "prisklass5": [
+    {
+      "id": 49,
+      "namn": "Quattro Formaggio",
+      "info":"Mozzarella, Gorgonzola, Vitost, Ruccola" ,
+      "ingredienser": ["pizzadeg", "tomatsås","mozzarella", "gorgonzola", "vitost", "ruccola"]
+    },
+    {
+      "id": 50,
+      "namn": "Reale",
+      "info":"Oxfile, Champinjoner, Gorgonzola, Bearnaisesås" ,
+      "ingredienser": ["pizzadeg", "tomatsås","oxfilé", "champinjoner", "gorgonzola", "bearnaisesås"]
+    },
+    {
+      "id": 51,
+      "namn": "Phoniex",
+      "info":"Oxfile, Köttfärs med stark krydda, Lök, Champinjoner",
+      "ingredienser": ["pizzadeg", "tomatsås","oxfilé", "köttfärs", "lök", "champinjoner"]
+    },
+    {
+      "id": 52,
+      "namn": "Spaderkung",
+      "info":"Köttfärssås, Skinka, Paprika, Lök, Bearniasesås" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","köttfärs", "skinka", "paprika", "lök", "bearnaisesås"]
+    },
+    {
+      "id": 53,
+      "namn": "Lucia",
+      "info":"Köttfärs med stark krydda, Champinjoner, Lök, Paprika, Bacon, Salami, Ägg" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","köttfärs", "champinjoner", "lök", "paprika", "bacon", "salami", "ägg"]
+    },
+    {
+      "id": 54,
+      "namn": "Häcken",
+      "info":"Tonfisk, Räkor, Champinjoner, Lök" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","tonfisk", "räkor", "champinjoner", "lök"]
+    },
+    {
+      "id": 55,
+      "namn": "Vänern",
+      "info":"Kycklingbitar, Jordnötter, Banan, Curry" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","kyckling", "jordnötter", "banan", "curry"]
+    },
+    {
+      "id": 56,
+      "namn": "Sonya",
+      "info":"Stark krydda, Skinka, Champinjoner, Tomat, peperoni, Salami" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","skinka", "champinjoner", "tomat", "peperoni", "salami"]
+    },
+    {
+      "id": 57,
+      "namn": "Blåvitt",
+      "info":"Oxfile, Skinka, Champinjoner, Lök, Bearnaisesås" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","oxfilé", "skinka", "champinjoner", "lök", "bearnaisesås"]
+    },
+    {
+      "id": 58,
+      "namn": "Triangeln",
+      "info":"Oxfile, Kebabkött, Skinka, Bearnasisesås" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","oxfilé", "kebabkött", "skinka", "bearnaisesås"]
+    },
+    {
+      "id": 59,
+      "namn": "Kyckling Pizza",
+      "info":"Kycklingbitar, Champinjoner, Lök, Paprika, Curry" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","kyckling", "champinjoner", "lök", "paprika", "curry"]
+    }
+  ],
+  "prisklass6": [
+    {
+      "id": 60,
+      "namn": "Viking",
+      "info":"Lufttorkad Skinka, Lök, Vitost, Gorgonzola, Ruccola, Vitlök" ,
+      "ingredienser": ["pizzadeg", "tomatsås","lufttorkad skinka", "lök", "vitost", "gorgonzola", "ruccola", "vitlök"]
+    },
+    {
+      "id": 61,
+      "namn": "Matkällan",
+      "info":"Halvinbakad: Oxfile, Lök, Vitlök, Färsk Tomat, Bearniasesås  " ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","oxfilé", "lök", "vitlök", "tomat", "bearnaisesås"]
+    },
+    {
+      "id": 62,
+      "namn": "Classica",
+      "info":"Oxfile, Skinka, Lök, Paprika, Vitlök, Sparris, Bearniasesås" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","oxfilé", "skinka", "lök", "paprika", "vitlök", "sparris", "bearnaisesås"]
+    },
+    {
+      "id": 63,
+      "namn": "Teresa",
+      "info":"Oxfile, Champinjoner, Lök, Paprika, Färsk Tomat, Bearniasesås" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","oxfilé", "champinjoner", "lök", "paprika", "tomat", "bearnaisesås"]
+    },
+    {
+      "id": 64,
+      "namn": "Dilan",
+      "info":"Oxfile, Paprika, Färsk Tomat, Sparris, Gorgonzola  Bearniassås" ,
+      "ingredienser": ["pizzadeg", "tomatsås","oxfilé", "paprika", "tomat", "sparris", "gorgonzola", "bearnaisesås"]
+    },
+    {
+      "id": 65,
+      "namn": "Niclas Special",
+      "info":"Kräftstjärtar, Köttfärs, Lök, Vitlök, Kebabsås, Stark krydda" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","kräftstjärtar", "köttfärs", "lök", "vitlök", "kebabsås"]
+    },
+    {
+      "id": 66,
+      "namn": "Florida",
+      "info":"Kräftstjärtar, Lök, Paprika, Sparris, Mango Chutney, Curry, Kebabasås" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","kräftstjärtar", "lök", "paprika", "sparris", "mango chutney", "curry", "kebabsås"]
+    },
+    {
+      "id": 67,
+      "namn": "Jägare",
+      "info":"Skinka, Köttfärs, Bacon, Oxfile, Lök, Vitlök" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","skinka", "köttfärs", "bacon", "oxfilé", "lök", "vitlök"]
+    },
+    {
+      "id": 68,
+      "namn": "Bagio",
+      "info":"Kebabkött, Skinka, Ananas, Bacon, Kebabsås" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","kebabkött", "skinka", "ananas", "bacon", "kebabsås"]
+    },
+    {
+      "id": 69,
+      "namn": "Sera Special",
+      "info":"Kebabkött, Isbergssallad, Tomat, Gurka, Lök, Peperoni, Kebabsås" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","kebabkött", "isbergssallad", "tomat", "gurka", "lök", "peperoni", "kebabsås"]
+    },
+    {
+      "id": 70,
+      "namn": "Parma",
+      "info":"Lufttorkad Skinka, Mozzarella, Ruccola, Färsk Tomat" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","lufttorkad skinka", "mozzarella", "ruccola", "tomat"]
+    },
+    {
+      "id": 71,
+      "namn": "Dellacasa",
+      "info":"Lufttorkad Skinka, Mozzarella, Pesto, Salami, Ruccola" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","lufttorkad skinka", "mozzarella", "pesto", "salami", "ruccola"]
+    },
+    {
+      "id": 72,
+      "namn": "Aryan Special",
+      "info":"Oxfile, Nötter, Mango Chutney,Banan, Curry, Stark krydda" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","oxfilé", "jordnötter", "mango chutney", "banan", "curry"]
+    },
+    {
+      "id": 73,
+      "namn": "Orientale",
+      "info":"Salami, Bacon, Vitlök, Lök, Paprika, Gorgonzola" ,
+      "ingredienser": ["pizzadeg", "tomatsås","salami", "bacon", "vitlök", "lök", "paprika", "gorgonzola"]
+    },
+    {
+      "id": 74,
+      "namn": "Milano",
+      "info":"Köttfärs, Skinka, Oxfile, Jalapeno, Bearnaisesås, Vitlök" ,
+      "ingredienser": ["pizzadeg", "tomatsås","köttfärs", "skinka", "oxfilé", "jalapeno", "bearnaisesås", "vitlök"]
+    },
+    {
+      "id": 75,
+      "namn": "Favoriten",
+      "info":"Oxfile, Salami, Paprika, Färsk Tomat, Mozzarella, Ruccola, Vitlök" ,
+      "ingredienser": ["pizzadeg", "tomatsås","oxfilé", "salami", "paprika", "tomat", "mozzarella", "ruccola", "vitlök"]
+    },
+    {
+      "id": 76,
+      "namn": "Volvo Jakob",
+      "info":"Kebabkött, Pommes, Valfri Sås" ,
+      "ingredienser": ["pizzadeg", "ost", "tomatsås","kebabkött", "pommes", "kebabsås"]
+    }
+  ],
+  "kebabratter": [
+    {
+      "id": 77,
+      "namn": "Kebab med bröd 105:-",
+      "info":"Kebabkött, Isbergsallad, Tomat, Gurka, Lök, Peperoni, Kebabsås" ,
+      "ingredienser": ["pizzadeg", "kebabkött", "isbergssallad", "tomat", "gurka", "lök", "peperoni", "kebabsås"]
+    },
+    {
+      "id": 78,
+      "namn": "Kebabrulle 120:-",
+      "info":"Kebabkött, Isbergsallad, Tomat, Gurka, Lök, Peperoni, Kebabsås" ,
+      "ingredienser": ["pizzadeg", "kebabkött", "isbergssallad", "tomat", "gurka", "lök", "peperoni", "kebabsås"]
+    },
+    {
+      "id": 79,
+      "namn": "Kycklingkebab med bröd 105:-",
+      "info":"Kycklingkebab, Isbergsallad, Tomat, Gurka, Lök, Peperoni, Kebabsås" ,
+      "ingredienser": ["pizzadeg", "kycklingkebab", "isbergssallad", "tomat", "gurka", "lök", "kebabsås"]
+    },
+    {
+      "id": 80,
+      "namn": "Falafelrulle 95:-",
+      "info":"Falafel, Isbergsallad, Tomat, Gurka, Lök, Peperoni, Kebabsås" ,
+      "ingredienser": ["pizzadeg", "falafel", "isbergssallad", "tomat", "gurka", "lök", "kebabsås"]
+    },
+    {
+      "id": 81,
+      "namn": "Falafeltallrik 95:-",
+      "info":"Falafel, Isbergsallad, Tomat, Gurka, Lök, Peperoni, Kebabsås, Pommes" ,
+      "ingredienser": ["falafel", "isbergssallad", "tomat", "gurka", "lök", "kebabsås", "pommes"]
+    },
+    {
+      "id": 82,
+      "namn": "Kebabtallrik 120:-",
+      "info":"Falafel, Isbergsallad, Tomat, Gurka, Lök, Peperoni, Kebabsås, Pommes" ,
+      "ingredienser": ["falafel", "isbergssallad", "tomat", "gurka", "lök", "peperoni", "kebabsås", "pommes"]
+    },
+    {
+      "id": 83,
+      "namn": "Rhodos med bröd 110:-",
+      "info":"Kebabkött, Isbergsallad, Tomat, Gurka, Lök, Vitost, Kebabsås" ,
+      "ingredienser": ["pizzadeg", "kebabkött", "isbergssallad", "tomat", "gurka", "lök", "vitost", "kebabsås"]
+    },
+    {
+      "id": 84,
+      "namn": "Rhodosrulle 125:-",
+      "info":"Kebabkött, Isbergsallad, Tomat, Gurka, Lök, Vitost, Kebabsås" ,
+      "ingredienser": ["pizzadeg","kebabkött", "isbergssallad", "tomat", "gurka", "lök", "vitost", "kebabsås"]
+    },
+    {
+      "id": 85,
+      "namn": "Rhodostallrik 125:-",
+      "info":"Kebabkött, Isbergsallad, Tomat, Gurka, Lök, Vitost, Kebabsås" ,
+      "ingredienser": ["pommes", "kebabkött", "isbergssallad", "tomat", "gurka", "lök", "vitost", "kebabsås"]
+    },
+    {
+      "id": 86,
+      "namn": "Kycklingkebabrulle 120:-",
+      "info":"Kycklingkebab, Isbergsallad, Tomat, Gurka, Lök, Kebabsås" ,
+      "ingredienser": ["pizzadeg", "kycklingkebab", "isbergssallad", "tomat", "gurka", "lök", "kebabsås"]
+    },
+    {
+      "id": 87,
+      "namn": "Kycklingkebabtallrik 120:-",
+      "info":"Kycklingkebab, Isbergsallad, Tomat, Gurka, Lök, Kebabsås, Pommes" ,
+      "ingredienser": ["kycklingkebab", "isbergssallad", "tomat", "gurka", "lök", "kebabsås", "pommes"]
+    },
+    {
+      "id": 88,
+      "namn": "Falafel med bröd 90:-",
+      "info":"Falafel, Isbergsallad, Tomat, Gurka, Lök, Kebabsås" ,
+      "ingredienser": ["pizzadeg", "falafel", "isbergssallad", "tomat", "gurka", "lök", "kebabsås"]
+    },
+    {
+      "id": 89,
+      "namn": "Hamburgare 150g 90:-",
+      "info":"Isbergssallad, Gurka, Tomat, Lök, Hamburgerdressing, Ketchup" ,
+      "ingredienser": ["hamburgarbröd", "hamburgare", "isbergssallad", "gurka", "tomat", "lök", "hamburgerdressing", "ketchup"]
+    },
+    {
+      "id": 90,
+      "namn": "Hamburgare meany 150g inklusive 33cl dryck 110:-",
+      "info":"Pommes, Isbergssallad, Gurka, Tomat, Lök, Hamburgerdressing, Ketchup" ,
+      "ingredienser": ["pommes", "hamburgarbröd", "hamburgare", "isbergssallad", "gurka", "tomat", "lök", "hamburgerdressing", "ketchup"]
+    },
+    {
+      "id": 91,
+      "namn": "Chicken nuggets 120:-",
+      "info":"8 bitar, pommes och valfri sås samt 33cl dryck" ,
+      "ingredienser": ["pommes", "kyckling", "kebabsås"]
+    }
+  ],
+  "sallader": [
+    {
+      "id": 92,
+      "namn": "Grekisk sallad 110:-",
+      "info":"Vitost, Isbergssallad, Gurka, Tomat, Paprika, Lök, Oliver" ,
+      "ingredienser": ["vitost", "isbergssallad", "gurka", "tomat", "paprika", "lök", "oliver"]
+    },
+    {
+      "id": 93,
+      "namn": "Kebabsallad 125:-",
+      "info":"Kebabkött, Isbergssallad, Gurka, Tomat, Paprika, Lök, Majs, Peperoni, Ananas, Kebabsås" ,
+      "ingredienser": ["kebabkött", "isbergssallad", "gurka", "tomat", "paprika", "lök", "majs", "peperoni", "ananas", "kebabsås"]
+    },
+    {
+      "id": 94,
+      "namn": "Ost- och skinksallad 125:-",
+      "info":"Ost, Skinka, Ananas, Ägg, Isbergssallad, Gurka, Tomat, Paprika, " ,
+      "ingredienser": ["ost", "skinka", "ananas", "ägg", "isbergssallad", "gurka", "tomat", "paprika"]
+    },
+    {
+      "id": 95,
+      "namn": "Räksallad 125:-",
+      "info":"Räkor, Sparris, Ananas, Ägg, Ost, Isbergssallad, Gurka, Tomat, Paprika" ,
+      "ingredienser": ["räkor", "sparris", "ananas", "ägg", "ost", "isbergssallad", "gurka", "tomat", "paprika"]
+    },
+    {
+      "id": 96,
+      "namn": "Tonfisksallad 125:-",
+      "info":"Tonfisk, Oliver, Majs, Sparris, Isbergssallad, Gurka, Tomat, Paprika, Lök" ,
+      "ingredienser": ["tonfisk", "oliver", "majs", "sparris", "isbergssallad", "gurka", "tomat", "paprika", "lök"]
+    },
+    {
+      "id": 97,
+      "namn": "Falafelsallad 110:-",
+      "info":"Falafel, Isbergssallad, Gurka, Tomat, Lök, Majs, Peperoni, Oliver" ,
+      "ingredienser": ["falafel", "isbergssallad", "gurka", "tomat", "lök", "majs", "peperoni", "oliver"]
+    },
+    {
+      "id": 98,
+      "namn": "Kycklingsallad 125:-",
+      "info":"Kyckling, Majs, Ananas, Isbergssallad, Gurka, Tomat, Paprika, Lök" ,
+      "ingredienser": ["kyckling", "majs", "ananas", "isbergssallad", "gurka", "tomat", "paprika", "lök"]
+    },
+    {
+      "id": 99,
+      "namn": "Specialsallad 125:-",
+      "info":"Skinka, Ost, Räkor, Ananas, Ägg,  Isbergssallad, Gurka, Tomat, Paprika" ,
+      "ingredienser": ["skinka", "ost", "räkor", "ananas", "ägg", "isbergssallad", "gurka", "tomat", "paprika"]
+    },
+    {
+      "id": 100,
+      "namn": "Skaldjurssallad 125:-",
+      "info":"Räkor, Musslor, Crabfish, Ägg, Isbergssallad, Gurka, Tomat, Paprika, Majs" ,
+      "ingredienser": ["räkor", "musslor", "crabfish", "ägg", "isbergssallad", "gurka", "tomat", "paprika", "majs"]
+    }
+  ],
+  "lasagne": [
+    {
+      "id": 101,
+      "namn": "Lasagne Al Forno 120:-",
+      "info":"Köttfärssås, Pastaplattor varvat med ostsås" ,
+      "ingredienser": ["köttfärs", "pastaplattor", "ostsås"]
+    },
+    {
+      "id": 102,
+      "namn": "Lasagne Gorgonzola 130:-",
+      "info":"Köttfärssås, Pastaplattor, varvat med gorgonzola" ,
+      "ingredienser": ["köttfärs", "pastaplattor", "gorgonzola"]
+    }
+  ]
+}
