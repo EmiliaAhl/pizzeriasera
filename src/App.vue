@@ -87,7 +87,7 @@ const currentView = computed(() => {
           <img
             class="position-absolute spinning-logo"
             src="./assets/cola.gif"
-            alt="Coca-Cola logo spinning"
+            alt="spinning Coca-Cola logo"
           />
         </section>
         <section
