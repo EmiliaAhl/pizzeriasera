@@ -23,10 +23,9 @@ window.addEventListener('hashchange', () => {
 
 //Väljer vilken komponent som ska visas
 //Använder slice för att ta bort # i början så att mina sökvägar stämmer
-//Om resultatet då blir tomt (som för startsidan) så läggs ett '/' till
 //Om det saknas matchande värde i routes visas en Page Not Found sida
 const currentView = computed(() => {
-  return routes[currentPath.value.slice(1) || '/'] || NotFound
+  return routes[currentPath.value.slice(1)] || NotFound
 })
 </script>
 
